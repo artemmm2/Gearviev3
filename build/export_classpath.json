@@ -1,0 +1,18 @@
+{
+  "projectPath": ":",
+  "classpaths": {
+    "test": [
+      "C:\\Users\\ACER\\Desktop\\ESP mod\\invsee\\build\\classes\\java\\test",
+      "C:\\Users\\ACER\\Desktop\\ESP mod\\invsee\\build\\resources\\test",
+      "C:\\Users\\ACER\\Desktop\\ESP mod\\invsee\\out\\test\\classes",
+      "C:\\Users\\ACER\\Desktop\\ESP mod\\invsee\\out\\test\\resources"
+    ],
+    "main": [
+      "C:\\Users\\ACER\\Desktop\\ESP mod\\invsee\\build\\classes\\java\\main",
+      "C:\\Users\\ACER\\Desktop\\ESP mod\\invsee\\build\\resources\\main",
+      "C:\\Users\\ACER\\Desktop\\ESP mod\\invsee\\build\\devlibs\\gearview-2.0.0-dev.jar",
+      "C:\\Users\\ACER\\Desktop\\ESP mod\\invsee\\out\\production\\classes",
+      "C:\\Users\\ACER\\Desktop\\ESP mod\\invsee\\out\\production\\resources"
+    ]
+  }
+}

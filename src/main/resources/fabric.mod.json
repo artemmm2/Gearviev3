@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "gearview",
+  "version": "${version}",
+  "name": "GearView",
+  "description": "Quickly view and copy player inventories (G Key).",
+  "authors": ["YourName"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/gearview/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.gearview.GearViewMod"
+    ],
+    "client": [
+      "com.example.gearview.client.GearViewClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": ">=1.21.4 <=1.21.11",
+    "java": ">=16",
+    "fabric-api": "*"
+  }
+}
